@@ -1,4 +1,4 @@
-ARG PYTHON_VERSION=3.14
+ARG PYTHON_VERSION=3.15
 ARG IMAGE_PLATFORM=linux/amd64
 ARG BASEIMAGE=docker.io/library/python:${PYTHON_VERSION}-slim-trixie
 

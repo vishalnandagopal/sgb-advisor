@@ -1,6 +1,6 @@
 [project]
 name = "sgb-advisor"
-version = "0.2.8"
+version = "0.2.9"
 description = "A tool to analyse Sovereign Gold Bonds and compare their yields."
 readme = "README.md"
 authors = [{ name = "Vishal Nandagopal", email = "dev@vishalnandagopal.com" }]
@@ -9,26 +9,26 @@ license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "loguru>=0.8.0",
-    "python-dotenv>=1.2.4",
-    "pyxirr>=0.10.8",
+    "python-dotenv>=1.2.0",
+    "pyxirr>=0.10.0",
     "requests>=2.34.2",
-    "boto3>=1.44.0",
-    "playwright>=1.65.0",
+    "boto3>=1.44.19",
+    "playwright>=1.65.3",
 ]
 keywords = ["sovereign-gold-bonds", "sgb", "india-finance", "finance"]
 
 [dependency-groups]
 dev = [
-    "boto3-stubs>=1.44.0",
-    "icecream>=2.2.0",
+    "boto3-stubs>=1.44.19",
+    "icecream>=2.3.0",
     "mypy>=2.4.1",
     "pre-commit==4.6.2",
     "pytest>=9.2.0",
-    "ruff>=0.17.4",
-    "ty>=0.0.101",
+    "ruff>=0.17.6",
+    "ty>=1.2.0",
     "types-requests>=2.33.0.20261030",
-    "uv>=0.13.7",
-    "zizmor>=1.32.0",
+    "uv>=0.13.13",
+    "zizmor>=1.33.1",
 ]
 build = ["uv_build>=0.13"]
 
@@ -55,7 +55,6 @@ build-backend = "uv_build"
 [tool.uv]
 required-version = ">=0.13.0"
 default-groups = "all"
-override-dependencies = ["pyyaml==6.0.1"]
 
 [tool.uv.build-backend]
 source-include = [
